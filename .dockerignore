@@ -1,0 +1,12 @@
+.git
+.next
+node_modules
+out
+dist
+.env
+.env.local
+.vercel
+*.log
+Dockerfile
+docker-compose.yml
+README.md
