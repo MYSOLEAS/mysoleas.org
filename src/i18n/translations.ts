@@ -198,6 +198,7 @@ const frPhrases: PhraseDictionary = {
 
 const enPhrases: PhraseDictionary = {
   ...frPhrases,
+  "Building financial autonomy from Africa to the world": "Building financial autonomy from Africa to the world",
   "Institution / Communaute / Impact": "Institution / Community / Impact",
   "Rejoindre l'aventure": "Join the journey",
   "Comprendre la mission": "Understand the mission",
